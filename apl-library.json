@@ -1,0 +1,20 @@
+{
+  "name": "django_ical",
+  "package": "django-ical",
+  "version": "1.0.0",
+  "title": "مكتبة django_ical للغة APL",
+  "description": "مكتبة django_ical للغة APL. كلمات عربية للغة APL تلف حزمة django_ical.",
+  "entry": "django_ical_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-ical"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_ical"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_ical"
+}
