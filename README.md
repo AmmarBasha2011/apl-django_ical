@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة django_ical للغة APL
 
 مكتبة django_ical للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_ical`.
